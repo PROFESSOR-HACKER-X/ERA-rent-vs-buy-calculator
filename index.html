@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rent vs Buy Calculator — ERA | CODE X</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+<header><span class="tag">ERA | CODE X · CALCULATOR</span><h1>Rent vs Buy Calculator</h1><p class="sub">Enter the home price, loan and rent details. See the monthly payment, true net cost of each path and the year buying starts to win.</p></header>
+<section class="card"><div class="grid g2">
+<div><label for="price">Home price (Rs)</label><input id="price" type="number" min="0" step="100000" value="15000000"></div>
+<div><label for="downPct">Down payment (%)</label><input id="downPct" type="number" min="0" max="100" value="20"></div>
+<div><label for="rate">Loan interest rate (% / year)</label><input id="rate" type="number" min="0" step="0.1" value="12"></div>
+<div><label for="term">Loan term (years)</label><input id="term" type="number" min="1" max="40" value="20"></div>
+<div><label for="rent">Monthly rent (Rs)</label><input id="rent" type="number" min="0" step="1000" value="60000"></div>
+<div><label for="rentUp">Rent increase (% / year)</label><input id="rentUp" type="number" min="0" step="0.5" value="8"></div>
+<div><label for="years">Years you will stay</label><input id="years" type="number" min="1" max="40" value="10"></div>
+<div><label for="growth">Home value growth (% / year)</label><input id="growth" type="number" min="0" step="0.5" value="5"></div>
+</div>
+<p class="msg" id="verdict"></p>
+<div class="grid g3" id="results"></div>
+<div style="margin-top:18px"><div class="row"><span class="chip">TOTAL RENT PAID</span><span class="grow"></span><b id="rentTotal"></b></div>
+<div class="bar-track" style="margin:8px 0 14px"><div class="bar-fill" id="rentBar"></div></div>
+<div class="row"><span class="chip">NET COST OF BUYING</span><span class="grow"></span><b id="buyTotal"></b></div>
+<div class="bar-track" style="margin:8px 0 4px"><div class="bar-fill" id="buyBar"></div></div></div>
+<p class="small">Net cost of buying = down payment + loan payments made − equity you own at the end (home value minus remaining loan). Taxes, insurance and maintenance are not included, so treat this as a guide, not financial advice.</p></section>
+<footer class="brand"><div>DEVELOPER : PROFESSOR | PARI</div><div>TEAM : ERA | FAMILY</div><a class="wa" href="https://whatsapp.com/channel/0029VbBGjOwHLHQS9vUIIl27" target="_blank" rel="noopener">&#9733; Join WhatsApp Channel</a></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
